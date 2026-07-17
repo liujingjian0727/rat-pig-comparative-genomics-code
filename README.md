@@ -39,7 +39,7 @@ Versions recorded for the wider manuscript workflow are listed in `software_vers
 Clone the repository and make the scripts executable:
 
 ```bash
-git clone https://github.com/USERNAME/rat-pig-comparative-genomics-code.git
+git clone https://github.com/liujingjian0727/rat-pig-comparative-genomics-code.git
 cd rat-pig-comparative-genomics-code
 chmod +x scripts/**/*.sh scripts/**/*.pl scripts/**/*.py workflows/commands_used/*.sh
 ```
