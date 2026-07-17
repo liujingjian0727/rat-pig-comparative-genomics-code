@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite this software release and the associated article."
+title: "Analysis scripts for comparative rat–pig skeletal-muscle genomics and ATAC-seq"
+type: software
+authors:
+  - family-names: "Liu"
+    given-names: "Jingjian"
+version: "1.0.0"
+date-released: "2026-07-17"
+license: MIT
+keywords:
+  - comparative genomics
+  - skeletal muscle
+  - ATAC-seq
+  - orthologous genes
+  - sequence evolution

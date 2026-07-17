@@ -1,0 +1,19 @@
+{
+  "title": "Analysis scripts for comparative rat–pig skeletal-muscle genomics and ATAC-seq",
+  "upload_type": "software",
+  "description": "Custom analysis scripts and exact command records corresponding to the manuscript-submission version of a comparative rat–pig skeletal-muscle genomics and ATAC-seq study.",
+  "creators": [
+    {
+      "name": "Liu, Jingjian"
+    }
+  ],
+  "keywords": [
+    "comparative genomics",
+    "skeletal muscle",
+    "ATAC-seq",
+    "orthologous genes",
+    "sequence evolution"
+  ],
+  "license": "MIT",
+  "version": "1.0.0"
+}

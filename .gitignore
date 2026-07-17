@@ -1,0 +1,28 @@
+# Large sequencing and alignment files
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.bai
+*.sam
+*.cram
+*.crai
+
+# Reference sequences and indexes
+*.fa
+*.fasta
+*.fna
+*.fai
+*.bt2
+*.bt2l
+*.ht2
+
+# Analysis outputs
+results/
+output/
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store

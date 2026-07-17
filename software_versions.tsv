@@ -1,0 +1,19 @@
+software	version	role	status
+Python	3.x	LongestTranscript.py runtime	Record exact patch version before accepted release
+Perl	5.x	Perl script runtime	Record exact patch version before accepted release
+samtools	1.19	FASTA indexing and alignment processing	Recorded from manuscript workflow
+bedtools	not recorded	Upstream interval and FASTA extraction	Record before accepted release
+EMBOSS	6.6.0.0	Needle identity and distmat genetic distance	Recorded from manuscript workflow
+MAFFT	not recorded	Sequence alignment option	Record actual version if used
+MUSCLE	not recorded	Sequence alignment option	Record actual version if used
+ClustalW	not recorded	Sequence alignment option	Record actual version if used
+Clustal Omega	not recorded	Sequence alignment option	Record actual version if used
+deepTools	3.5.5	alignmentSieve ATAC-seq filtering	Recorded from manuscript workflow
+MACS3	not recorded	ATAC-seq peak calling	Record before accepted release
+fastp	0.23.2	Read quality control	Recorded from manuscript workflow
+Bowtie2	2.5.4	ATAC-seq alignment	Recorded from manuscript workflow
+HISAT2	2.2.1	RNA-seq alignment	Recorded from manuscript workflow
+Rsubread/featureCounts	2.20.0	RNA-seq quantification	Recorded from manuscript workflow
+BLAST	2.16.0	Sequence comparison	Recorded from manuscript workflow
+KaKs_Calculator	3.0	Ka/Ks estimation	Recorded from manuscript workflow
+R	4.5.3	Statistical analysis	Recorded from manuscript workflow

@@ -1,0 +1,15 @@
+name: rat-pig-comparative-genomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python>=3.9
+  - perl
+  - samtools=1.19
+  - bedtools
+  - emboss=6.6.0
+  - mafft
+  - muscle
+  - clustalo
+  - deeptools=3.5.5
+  - macs3
