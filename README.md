@@ -1,5 +1,7 @@
 # Rat–pig comparative genomics and ATAC-seq analysis scripts
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21405030.svg)](https://doi.org/10.5281/zenodo.21405030)
+
 Version **1.0.0 (manuscript-submission release)**
 
 This repository contains the custom scripts and exact command records used for selected annotation, sequence-comparison, regulatory-sequence, and ATAC-seq processing steps in a comparative rat–pig skeletal-muscle study.
